@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jhoneribert Pernía - Portafolio de Diseño Gráfico</title>
+    <link rel="stylesheet" href="css/formulario.css">
+    <link rel="stylesheet" href="/css/fuentes.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="nav container">
+            <a href="../index.html" class="nav-logo"><img src="../img/logo capibara blanco-08.png"></a>
+            <div class="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="../index.html" class="nav-link">Inicio</a></li>
+                    <li class="nav-item"><a href="#sobre-mi" class="nav-link">Sobre mi</a></li>
+                    <li class="nav-item dropdown">
+                        <a href="#proyectos" class="nav-link">Proyectos</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="../Paginas internas/logofolio.html">Logofolio</a></li>
+                            <li><a href="../Paginas internas/branding.html">Branding</a></li>
+                            <li><a href="../Paginas internas/packaging.html">Packaging</a></li>
+                            <li><a href="../Paginas internas/editorial.html">Editorial</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a href="#contacto" class="nav-link">Contáctame</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <section class="contacto">
+  <div class="ct-wrap">
+
+    <header class="ct-head">
+      <a href="../index.html" class="ct-back" aria-label="Volver">
+        <img src="../img/icono-back-24.png" alt="" class="ct-back__icon">
+      </a>
+
+      <div class="ct-titleWrap">
+        <img src="../img/deco titulos-10.png" alt="" class="ct-titleDeco">
+        <h1 class="ct-title">Contáctame</h1>
+      </div>
+
+      <p class="ct-desc">
+        <strong>¡Cuéntame sobre tu proyecto!</strong><br>
+        Llena el formulario y detalla toda la información posible y así llevar tu idea al siguiente nivel.
+      </p>
+    </header>
+
+    <div class="ct-card">
+      <img src="../img/form-deco-09.png" alt="" class="ct-deco ct-deco-1">
+      <img src="../img/form-deco-10.png" alt="" class="ct-deco ct-deco-2">
+
+      <form class="ct-form" id="contactForm" action="#enviado" method="get" novalidate>
+        <label class="tx-only" for="name">Nombre</label>
+        <input id="name" name="name" type="text" placeholder="Nombre" required>
+
+        <label class="tx-only" for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="Email" required>
+
+        <label class="tx-only" for="msg">Mensaje</label>
+        <textarea id="msg" name="message" placeholder="Mensaje" rows="7" required></textarea>
+      </form>
+    </div>
+
+    <div class="ct-btnWrap">
+      <button class="ct-submit" type="submit" form="contactForm">Enviar</button>
+    </div>
+
+<div id="enviado" class="close" role="status" aria-live="polite">
+  <span>¡Tu mensaje se ha enviado con éxito!</span>
+  <a class="close-btn" href="../index.html" aria-label="Cerrar">×</a>
+</div>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+
+    <div class="footer-left">
+
+      <a href="../index.html" class="brand">
+        <img src="../img/capibara logotipo completo-14.png" alt="Capibara" class="brand-mark">
+      </a>
+
+      <span class="divider" aria-hidden="true"></span>
+
+      <nav class="social">
+        <a href="https://behance.net/Jhoneribert" target="_blank" rel="noopener" class="social-btn" aria-label="Behance">
+          <img src="../img/redes-11.png" alt="" class="social-icon">
+        </a>
+        <a href="https://instagram.com/capibara.desing/" target="_blank" rel="noopener" class="social-btn" aria-label="Instagram">
+          <img src="../img/redes-12.png" alt="" class="social-icon">
+        </a>
+        <a href="https://linkedin.com/in/jhoneribert-pernia-velasquez-56a046200/" target="_blank" rel="noopener" class="social-btn" aria-label="LinkedIn">
+          <img src="../img/redes-13.png" alt="" class="social-icon">
+        </a>
+      </nav>
+    </div>
+
+  <p class="footer-right">Todos los derechos reservados.</p>
+  </div>
+    </footer>
+
+</body>
+</html>
+
